@@ -119,7 +119,7 @@ window open so you can catch up with all the steps more easily.
 
 ## R Part 2
 
-### Positive
+### Positive
 
 - I really liked the dplyr session. I thought the slides that accompanied the lessons really helped me visualise and understand the functions used and
 therefore made writing the code more intuitive.
