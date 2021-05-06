@@ -20,7 +20,7 @@ The learner feedback after each lesson was collected online through Qualtrics. W
 - Make the drop-in software installation session compulsory
 - Reinforce use of multiple monitors/windows at start of introduction
 - Reduce emphasis on "calculator" section of familiarising learners with `R` and `RStudio`
-- Drop the "Programming in `R`" section for time; maybe move to end of notes/slides so that 
+- Drop the "Programming in `R`" section for time; maybe move to end of notes/slides so that learners can self-study?
 - Dropping into a breakout room with a helper isolates learners from the main session so...
   - maybe live broadcast the instructor on YouTube so that learners who drop into breakout rooms can see where the lesson is and catch up?
 - Greater clarity in description of mutate() column creation
