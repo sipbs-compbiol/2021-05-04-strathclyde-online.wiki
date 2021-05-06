@@ -87,7 +87,7 @@ the notes. Also, perhaps it would be useful to have the opportunity to do some "
 - I think the R module went a bit too fast for those with no knowledge of bioinformatic. It was still understandable but maybe it would have been
 easier if it was slower
 - Went a bit fast at times, when we got onto the harder things. But I managed to follow the notes
-would be good if you covered finding, installing and using different R packages
+- would be good if you covered finding, installing and using different R packages
 - Timing was off, had to leave the session before it finished... Also faffing about with screen share was taking up valuable time.
 - The beginning bit explaining how the maths symbols work in R (calculator R) was maybe a bit long
 - Rapid jumps between slides and the Rstudio window making it difficult sometimes to finish the commands written in the scripts - Give some time to the audience to finish typing up command lines before moving on to the powerpoint slides
